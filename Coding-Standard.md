@@ -58,15 +58,24 @@ Yes:
 ```jsx
 return (
     <div>
-        ...
+        <div>
+            ...
+        </div>
     </div>
 );
+```
+
+Yes:
+```jsx
+return <div>...</div>;
 ```
 
 No:
 ```jsx
 return <div>      // "div" is on the same line as "return"
-   ...
+    <div>
+        ...
+    </div>
 </div>;
 ```
 
