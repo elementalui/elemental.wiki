@@ -1,5 +1,3 @@
-## Elemental Coding Standard
-
 * [Syntax](#syntax)
   * [Order your methods with lifecycle first and render last.](#order-your-methods-with-lifecycle-first-and-render-last)
   * [Name handlers handleEventName.](#name-handlers-handleeventname)
@@ -12,12 +10,6 @@
   * [Prefer <a href="http://facebook.github.io/react/docs/interactivity-and-dynamic-uis.html#what-components-should-have-state">props to state</a>.](#prefer-props-to-state)
   * [Use <a href="http://facebook.github.io/react/docs/reusable-components.html">propTypes</a>.](#use-proptypes)
   * [<em>Never</em> store state in the DOM.](#never-store-state-in-the-dom)
-* [React libraries and components](#react-libraries-and-components)
-  * [Do not use Backbone models.](#do-not-use-backbone-models)
-  * [Minimize use of jQuery.](#minimize-use-of-jquery)
-  * [Reuse standard components.](#reuse-standard-components)
-
-----
 
 ### Syntax
 
